@@ -1,0 +1,73 @@
+.container {
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 25px 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+
+  label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #555;
+  }
+
+  input {
+    padding: 11px 12px;
+    border-radius: 8px;
+    border: 1px solid #dcdfe3;
+    font-size: 14px;
+    transition: 0.2s ease;
+
+    &:focus {
+      outline: none;
+      border-color: #4facfe;
+      box-shadow: 0 0 0 2px rgba(79, 172, 254, 0.15);
+    }
+  }
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+
+  button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+  }
+
+  button:hover {
+    transform: scale(1.03);
+  }
+
+  button[type='submit'] {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    color: #fff;
+  }
+
+  .cancel-btn {
+    background: #ecf0f1;
+    color: #333;
+  }
+}

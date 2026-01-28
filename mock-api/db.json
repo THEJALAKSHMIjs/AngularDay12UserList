@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "Sara",
+      "email": "sara@gmail.com",
+      "age": 22
+    },
+    {
+      "id": "28d5",
+      "name": "Aswanth",
+      "email": "aswanth@gmail.com",
+      "age": 22
+    },
+    {
+      "id": "4198",
+      "name": "kean",
+      "email": "kean@gmail.com",
+      "age": 21
+    }
+  ]
+}
